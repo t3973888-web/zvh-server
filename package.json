@@ -1,0 +1,7 @@
+{
+  "name": "zvh-server",
+  "main": "server.js",
+  "dependencies": {
+    "ws": "^8.0.0"
+  }
+}
